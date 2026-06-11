@@ -1,0 +1,7 @@
+name,intakeTimes,pillsPerTime,totalPills,remainingPills,nutrientName,amount,unit
+비타민D 영양제,MORNING,1,70,56,아연,30.0,mg
+비타민D 영양제,MORNING,1,70,56,비타민D,90.0,ug
+종합비타민,LUNCH,1,30,29,비타민C,100.0,mg
+종합비타민,LUNCH,1,30,29,철,12.0,mg
+종합비타민,LUNCH,1,30,29,비타민D,15.0,ug
+마그네슘,LUNCH,1,5,5,마그네슘,500.0,mg
